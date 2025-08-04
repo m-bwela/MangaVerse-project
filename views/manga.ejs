@@ -1,0 +1,27 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container">
+    <div class="details">
+      <div class="title">
+        <h1>Title: <%= manga.title %></h1>
+        <p>Synopsis: <%= manga.synopsis %></p>
+      </div>
+  
+      <div class="detail">
+        <div class="image">
+          <a href="/manga/<%= manga.mal_id %>"><img src="<%= manga.images.jpg.image_url %>"/></a>
+        </div>
+        <div class="manga-details">
+          <p>Type: <%= manga.type %></p>
+          <p>Chapters: <%= manga.chapters %></p>
+          <p>Status: <%= manga.status %></p>
+          <p>Published: <%= manga.published.string %></p>
+          <p>Score: <%= manga.score %></p>
+          <p>Rank: <%= manga.rank %></p>
+          <p>Popularity: <%= manga.popularity %></p>
+        </div>
+      </div>
+    </div>
+</div>
+
+<%- include("partials/footer.ejs") %>

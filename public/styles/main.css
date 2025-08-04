@@ -1,0 +1,322 @@
+body {
+    background-color: #3D0000;
+    background-image: url("https://www.transparenttextures.com/patterns/diagmonds.png");
+    align-content: center;
+    display: grid;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+input[type=text] {
+    width: 130px;
+    -webkit-transition: width 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out;
+}
+
+/* When the input field gets focus, change its width to 100% */
+input[type=text]:focus {
+    width: 100%;
+}
+
+/* Style the search field */
+form.example input[type=text] {                 
+    padding: 10px;
+    font-size: 17px;
+    border: 1px solid grey;
+    float: left;
+    width: 80%;
+    background: #f1f1f1;
+}
+
+/* Style the submit button */
+form.example button {           
+    float: left;
+    width: 20%;
+    padding: 10px;
+    background: #2196F3;
+    color: white;
+    font-size: 17px;
+    border: 1px solid grey;
+    border-left: none; /* Prevent double borders */
+    cursor: pointer;
+}
+
+form.example button:hover {
+    background: #0b7dda;
+}
+
+form.example::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+details {
+    background-color: #f1f1f1;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.title {
+    font-size: 24px;
+    color: #f1f1f1;
+    margin-bottom: 10px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.title h1 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #f1f1f1;
+}
+
+.btn {
+    background-color: DodgerBlue;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: RoyalBlue;
+}
+
+#myBtn {
+    background-color: #630000;
+    border: none;
+    color: #EEEBDD;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    position: fixed;
+    z-index: 99;
+    bottom: 20px;
+    right: 30px;
+    border-radius: 10px;
+}
+
+#myBtn:hover {
+    background-color: #1B1717;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-right: 10px;
+}
+
+.image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    padding: 10px;
+}
+
+.navbar-brand {
+    color: #f1f1f1;
+    font-size: 24px;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.navbar-brand:hover {
+    color: #f1f1f1;
+    text-decoration: underline;
+}
+
+.container-fluid {
+    padding: 20px;
+    background-color: #3D0000;
+    color: #f1f1f1;
+}
+
+.manga-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.manga-details p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.manga-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-gap: 25px;
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.manga-card {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    height: 400px;
+}
+
+.manga-card img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 9px;
+    margin-bottom: 10px;
+}
+
+.manga-card p {
+    font-size: 16px;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.column {
+    margin-bottom: 20px;
+}
+
+.manga-card:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+    
+    .navbar-brand {
+        font-size: 20px;
+    }
+    
+    .container-fluid {
+        padding: 10px;
+    }
+    
+    .manga-card {
+        width: 100%;
+        height: auto;
+    }
+    
+    .manga-card img {
+        max-width: 150px;
+        height: auto;
+    }
+    
+    .manga-list {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    
+}
+
+p {
+    font-size: 16px;
+    color: #f1f1f1;
+    margin: 5px 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fa {
+    color: #f1f1f1;
+    font-size: 20px;
+    text-align: center;
+    margin: 0 10px;
+    transition: color 0.3s;
+    &:hover {
+        color: #0b7dda;
+    }
+}
+
+.fa-github {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.3s;
+    background: black;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.fa-linkedin {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.3s;
+    background: #0077b5;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.fa-twitter {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.3s;
+    background: #1DA1F2;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.fa-instagram {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.3s;
+    background: #C13584;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.footer {
+    background-color: #000000;
+    color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

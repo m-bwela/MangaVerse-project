@@ -1,0 +1,32 @@
+<%- include("partials/header.ejs") %>
+ 
+<div class="container">
+    <div class="column">
+        <h2>Manga of Choice</h2>
+            <div class="manga-list">
+             <% if (locals.data && locals.data.length > 0) { %>
+                 <% data.forEach(manga => { %>
+                    <a class="manga-card" href="/manga/<%= manga.mal_id %>">
+                        <img src="<%= manga.images.jpg.image_url %>" alt="manga image">
+                        <p><%= manga.title %></p>
+                    </a>   
+                        <% }); %>
+     
+            <% } else if(locals.search&& locals.search.length > 0) { %>
+                <h2>Trying to find: "<%= query %>"</h2>
+                <% search.forEach(manga => { %>
+                    <a class="manga-card" href="manga/<%= manga.mal_id %>">
+                            <img src="<%= manga.images.jpg.image_url %>" alt="manga image">
+                            <p><%= manga.title %></p>
+                    </a> 
+                <% }); %>
+            <% } %>
+
+        </div>
+    </div>
+    
+</div>
+
+
+ <%- include("partials/footer.ejs") %>
+    

@@ -1,0 +1,22 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container">
+    <div class="column">
+        <h2>Searching for: <%= query %></h2>
+        <div class="manga-list">
+           <%if (locals.data && locals.data.length) { %>
+               <% data.forEach(manga => { %>
+                <a class="manga-card" href="/manga/<%= manga.mal_id %>">
+                <img src="<%= manga.images.jpg.image_url %>" alt="manga image">
+                <p><%= manga.title %></p>
+                </a>
+               <% }); %> 
+           <% } else { %>
+                <p>No manga exists for "<%= data %>"</p>
+           <% } %>
+
+        </div>
+    </div>
+</div>
+
+<%- include("partials/footer.ejs") %>
